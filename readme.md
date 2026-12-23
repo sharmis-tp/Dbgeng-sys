@@ -29,3 +29,7 @@ Ensure `dbgeng.dll` and `dbghelp.dll` are available.
 ```
 C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
 ```
+
+## Credits
+
+`Cargo.toml` names Naim A. as the original author of this code.
